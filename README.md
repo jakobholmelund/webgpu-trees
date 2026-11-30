@@ -1,5 +1,7 @@
 # Trees
 
+> **This repository has moved.** `webgpu-trees` is now developed in the [webgpu-biome workspace](https://github.com/jakobholmelund/webgpu-biome/tree/main/packages/trees), alongside the other WebGPU landscape libraries. Its full history is there, and this repository is archived and read-only.
+
 Trees for three.js on WebGPU, written in TSL: grown from a species' data to
 each tree's own measured size, and drawn in their tens of thousands. It is the
 sibling of [webgpu-grass](https://github.com/jakobholmelund/webgpu-grass), and
